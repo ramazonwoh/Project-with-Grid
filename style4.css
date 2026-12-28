@@ -3,6 +3,8 @@
     margin: 0;
 }
 .container{
+    margin: auto;
+    max-width: 1200px;
     display: grid;
     grid-template-columns: repeat(28, 1fr 100зч);
     grid-template-rows: repeat(28, 10px);
@@ -13,9 +15,11 @@
     /* column-gap: 10px; */
 }
 .div{
+    margin: auto;
+    max-width: 1200px;
     display: flex;
     justify-content: space-between;
-    margin: 30px;
+    margin-top: 30px;
     margin-bottom: 10px;
     font-size: 40px;
 }
@@ -23,9 +27,12 @@
 .a1{
     text-decoration: none;
     padding: 10px;
-    background-color: rgb(4, 101, 211);
+    background-color: rgb(53, 130, 217);
     border-radius: 10px;
     color: aliceblue;
+}
+.a1:hover{
+    background-color: rgb(151, 86, 211);
 }
 .item{
     /* width: 400px; */

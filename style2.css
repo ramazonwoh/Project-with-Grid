@@ -4,8 +4,8 @@
     box-sizing: border-box;
 }
 .container{
-    /* margin: auto;
-    max-width: 1200px; */
+    margin: auto;
+    max-width: 1200px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     grid-template-rows: repeat(43, 100px);
@@ -16,10 +16,12 @@
     /* column-gap: 10px; */
 }
 .div{
+    margin: auto;
+    max-width: 1150px;
     display: flex;
     justify-content: space-between;
-    margin: 30px;
     margin-bottom: 10px;
+    margin-top: 30px;
     font-size: 40px;
 }
 
@@ -29,6 +31,9 @@
     background-color: rgb(4, 101, 211);
     border-radius: 10px;
     color: aliceblue;
+}
+.a1:hover{
+    background-color: rgb(131, 72, 187);
 }
 .item{
     background-color: rgb(52, 251, 65);

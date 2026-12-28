@@ -4,8 +4,8 @@
     box-sizing: border-box;
 }
 .container{
-    /* margin: auto;
-    max-width: 1200px; */
+    margin: auto;
+    max-width: 1200px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     grid-template-rows: repeat(4, 100px);
@@ -16,9 +16,12 @@
     /* column-gap: 10px; */
 }
 .div{
+    margin: auto;
+    max-width: 1200px;
     display: flex;
     justify-content: space-between;
-    margin: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
     gap: 400px;
     font-size: 40px;
 }
@@ -29,6 +32,9 @@
     background-color: rgb(4, 101, 211);
     border-radius: 10px;
     color: aliceblue;
+}
+.a1:hover{
+    background-color: #733FC8;
 }
 .item{
     background-color: aliceblue;
