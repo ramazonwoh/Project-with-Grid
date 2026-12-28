@@ -15,11 +15,20 @@
     /* row-gap: 10px; */
     /* column-gap: 10px; */
 }
-.h1{
-    margin: auto;
-    text-align: center;
+.div{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    margin-bottom: 10px;
     font-size: 40px;
+}
+
+.a1{
+    text-decoration: none;
     padding: 10px;
+    background-color: rgb(4, 101, 211);
+    border-radius: 10px;
+    color: aliceblue;
 }
 .item{
     background-color: rgb(52, 251, 65);
